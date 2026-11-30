@@ -478,7 +478,7 @@ tbody tr:hover .copy-badge { opacity: 1; }
 <section id="info-cards" class="no-print grid md:grid-cols-3 gap-4 mb-10">
 <div class="bg-white border border-sandBorder rounded-2xl p-5 shadow-sm">
 <div class="flex items-center gap-2.5 mb-2"><span class="w-9 h-9 rounded-full bg-[#E9F2E7] flex items-center justify-center text-lg shrink-0">💡</span><h3 class="font-heading font-bold text-brandNavy">How to use this chart</h3></div>
-<p class="text-sm text-muted leading-relaxed">Simply find what you need, check the value, and put it to use.</p>
+<p class="text-sm text-muted leading-relaxed">Pick the use case that matches your task, copy its formula, and swap in your own lookup value, search range, and return range.</p>
 </div>
 <div class="bg-white border border-sandBorder rounded-2xl p-5 shadow-sm">
 <div class="flex items-center gap-2.5 mb-2"><span class="w-9 h-9 rounded-full bg-[#EDE9F7] flex items-center justify-center text-lg shrink-0">🖨️</span><h3 class="font-heading font-bold text-brandNavy">Printing tips</h3></div>
@@ -490,7 +490,19 @@ tbody tr:hover .copy-badge { opacity: 1; }
 </div>
 </section>
 <section id="seo-guide-section" class="no-print bg-white rounded-2xl border border-sandBorder p-6 sm:p-8 space-y-6 text-ink text-sm sm:text-base leading-relaxed mb-10">
-<div><h2 class="font-heading text-xl sm:text-2xl font-bold text-brandNavy mb-3">How to Print &amp; Use This Chart</h2><p class="mb-3">Pin this chart where you work: it packs 12 entries and 4 columns ( Use Case , Formula , What It Does , Note ) into one printable page, built for quick lookups.</p><p class="mb-3">Scan down the Use Case column to your item, then read across for Formula, What It Does, Note.</p><p class="mb-3">Example: for Basic lookup , the chart gives Formula of =XLOOKUP(A2, B:B, C:C) .</p></div>
+<div><h2 class="font-heading text-xl sm:text-2xl font-bold text-brandNavy mb-3">How to Print &amp; Use This Chart</h2><p class="mb-3">Pin this chart where you work: it packs 12 entries and 4 columns ( Use Case , Formula , What It Does , Note ) into one printable page, built for quick lookups.</p><p class="mb-3">Scan down the Use Case column to your item, then read across for Formula, What It Does, Note.</p><p class="mb-3">Example: for Basic lookup , the chart gives Formula of =XLOOKUP(A2, B:B, C:C) .</p><h3 class="font-heading text-lg sm:text-xl font-bold text-brandNavy mb-3">How to use this chart — and the mistakes to avoid</h3>
+<p>Start with the use case, not the formula. Find the row that matches what you need — a basic lookup, a fallback, a look left, the last match, a wildcard, an approximate match, a two-way lookup, a whole row, multiple criteria, or a horizontal lookup — then copy the formula and swap in your own cells. Wrap a lookup in IFERROR, as in =IFERROR(XLOOKUP(...), 0), when the result feeds a sum, and use =XLOOKUP(A2, B1:Z1, B2:Z2) for a horizontal lookup that replaces HLOOKUP.</p>
+<p>Add a fourth argument for a fallback, as in =XLOOKUP(A2, B:B, C:C, "Not found"), and a missing value returns that text instead of #N/A. To look left, swap the ranges: =XLOOKUP(A2, C:C, B:B) searches column C and returns from column B, something VLOOKUP cannot do. For the last match, use =XLOOKUP(A2, B:B, C:C, , , -1), which searches from the bottom. A wildcard match uses mode 2, as in =XLOOKUP(A2, B:B, C:C, , 2), so * and ? match partial text.</p>
+<p>Approximate matches use -1 for the next smaller value, for price tiers and tax bands, and 1 for the next larger value, for thresholds. A two-way lookup nests one XLOOKUP inside another — =XLOOKUP(A2, B:B, XLOOKUP(A3, C1:Z1, C:Z)) — to match a row and a column at once. To return a whole row, widen the return range: =XLOOKUP(A2, B:B, C:Z) spills the entire row across the columns. Multiple criteria use a boolean array, as in =XLOOKUP(1, (B:B=A2)*(C:C=A3), D:D).</p>
+<h4 class="font-heading text-base font-bold text-brandNavy mb-2">Common mistakes to avoid</h4>
+<ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base">
+<li>Leaving out the fallback — a missing value returns #N/A.</li>
+<li>Using VLOOKUP habits — XLOOKUP looks left as easily as right.</li>
+<li>Forgetting the search-mode argument — the last-match formula returns the first match.</li>
+<li>Mixing up the approximate-match signs — -1 finds the next smaller value, 1 the next larger.</li>
+<li>Blaming the formula for a typo or trailing space — check the value exists first.</li>
+</ul>
+</div>
 </section>
 <section id="faq-section" class="no-print mb-10">
 <div class="bg-[#0B2E1B] text-white rounded-t-2xl px-5 py-3 flex items-center gap-2.5">
