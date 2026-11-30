@@ -281,7 +281,7 @@ tailwind.config = { theme: { extend: { colors: { forest: '#14532D', pine: '#1B43
 <div class="leading-none"><span class="font-heading font-bold text-[21px] tracking-tight text-pine block">Hoorvia</span><span class="hidden sm:block text-[9.5px] font-semibold tracking-[0.16em] text-muted uppercase mt-0.5">Print &bull; Plan &bull; Create</span></div>
 </a>
 <nav class="vip-nav-links hidden lg:flex flex-nowrap items-center gap-1 text-sm font-medium text-muted shrink-0 whitespace-nowrap" aria-label="Main Categories">
-<a href="/kitchen/index.html" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-semibold bg-sage/25 text-pine transition-colors whitespace-nowrap shrink-0">Kitchen & Cooking</a><a href="/crafting" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Crafting & DIY</a><a href="/home-health" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Home & Health Trackers</a><a href="/tech" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Tech & Software</a>
+<a href="/kitchen/" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-semibold bg-sage/25 text-pine transition-colors whitespace-nowrap shrink-0">Kitchen & Cooking</a><a href="/crafting" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Crafting & DIY</a><a href="/home-health" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Home & Health Trackers</a><a href="/tech" class="px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-medium text-muted hover:text-brandTeal hover:bg-sand/60 transition-colors whitespace-nowrap shrink-0">Tech & Software</a>
 </nav>
 <div class="flex flex-nowrap items-center gap-2 shrink-0 whitespace-nowrap">
 <div class="hidden md:flex items-center gap-2 bg-white border border-sandBorder rounded-full pl-3 pr-2 py-1.5 shadow-sm w-44 lg:w-60">
@@ -294,7 +294,7 @@ tailwind.config = { theme: { extend: { colors: { forest: '#14532D', pine: '#1B43
 <article class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
 
 <div id="breadcrumb-bar" class="no-print flex flex-wrap items-center gap-2 mb-5 text-xs sm:text-sm text-muted">
-<nav class="flex items-center gap-1.5"><a href="/" class="hover:text-brandTeal font-medium">Home</a><span>&rsaquo;</span><a href="/kitchen/index.html" class="hover:text-brandTeal font-medium">Kitchen &amp; Cooking</a><span>&rsaquo;</span><span class="text-ink font-semibold">Roast Cooking Time & Temperature Chart (Beef, Pork & Lamb)</span></nav>
+<nav class="flex items-center gap-1.5"><a href="/" class="hover:text-brandTeal font-medium">Home</a><span>&rsaquo;</span><a href="/kitchen/" class="hover:text-brandTeal font-medium">Kitchen &amp; Cooking</a><span>&rsaquo;</span><span class="text-ink font-semibold">Roast Cooking Time & Temperature Chart (Beef, Pork & Lamb)</span></nav>
 </div>
 <section id="hero-band" class="hero-band relative overflow-hidden rounded-3xl border border-sandBorder mb-6">
 <div class="relative z-10 grid lg:grid-cols-5 gap-8 items-center px-5 sm:px-8 lg:px-10 py-8 sm:py-10">
@@ -417,7 +417,7 @@ tailwind.config = { theme: { extend: { colors: { forest: '#14532D', pine: '#1B43
 <section id="info-cards" class="no-print grid md:grid-cols-3 gap-4 mb-10">
 <div class="bg-white border border-sandBorder rounded-2xl p-5 shadow-sm">
 <div class="flex items-center gap-2.5 mb-2"><span class="w-9 h-9 rounded-full bg-[#E9F2E7] flex items-center justify-center text-lg shrink-0">💡</span><h3 class="font-heading font-bold text-brandNavy">How to use this chart</h3></div>
-<p class="text-sm text-muted leading-relaxed">Simply find what you need, check the value, and put it to use.</p>
+<p class="text-sm text-muted leading-relaxed">Pull the roast 10°F below your serving temperature and let the rest finish the job — a prime rib pulled at 122°F–125°F reaches 135°F after a 25-minute rest.</p>
 </div>
 <div class="bg-white border border-sandBorder rounded-2xl p-5 shadow-sm">
 <div class="flex items-center gap-2.5 mb-2"><span class="w-9 h-9 rounded-full bg-[#EDE9F7] flex items-center justify-center text-lg shrink-0">🖨️</span><h3 class="font-heading font-bold text-brandNavy">Printing tips</h3></div>
@@ -437,7 +437,18 @@ tailwind.config = { theme: { extend: { colors: { forest: '#14532D', pine: '#1B43
           <li><strong>Rest 20 Minutes While Cranking Oven to 500°F:</strong> Remove the roast and tent loosely with foil while your oven heats to 500°F (or heat a cast-iron skillet).</li>
           <li><strong>Blast for 8–10 Minutes for a Crackling Crust:</strong> Return the rested roast to the 500°F oven for just 8 to 10 minutes until the exterior fat cap blisters golden brown. Carve immediately—no second rest required!</li>
         </ol>
-        </div>
+        <h3 class="font-heading text-lg sm:text-xl font-bold text-brandNavy mb-3">How to use this chart — and the mistakes to avoid</h3>
+<p class="mb-3">Find your cut in the beef, pork, or lamb section, then read across the row: oven temperature, minutes per pound, pull temperature, and final rested temperature. The pull temperature is the number that matters most, because it is when the roast comes out of the oven, not when it is served. A large roast keeps cooking as it rests, rising 10°F to 15°F, so a prime rib pulled at 122°F–125°F finishes at 135°F after a 25-minute rest, and a whole beef tenderloin pulled at 123°F–125°F reaches 135°F after 15 minutes.</p>
+<p class="mb-3">Estimate total time by multiplying minutes per pound by weight: a 6-pound prime rib at 15–18 minutes per pound needs roughly 90 to 108 minutes, while a 4-pound boneless pork loin at 20–24 minutes per pound needs about 80 to 96 minutes. But minutes per pound is only a rough guide, because a long, thin cut cooks far faster than a thick, round one of the same weight, so always check the thickest part with a thermometer. Match the method to the cut: leave tender roasts uncovered so the outside browns, and cook tough cuts like chuck pot roast and brisket covered at 300°F or 250°F until they reach 200°F–205°F and turn fork-shred tender.</p>
+<h4 class="font-heading text-base font-bold text-brandNavy mb-2">Common mistakes to avoid</h4>
+<ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base">
+
+<li>Treating minutes per pound as exact: the same weight cooks at very different speeds depending on thickness and shape, so start checking early with a thermometer.</li>
+
+
+
+</ul>
+</div>
 </section>
 <section class="no-print bg-white rounded-2xl border border-sandBorder p-6 sm:p-8 mb-10">
 <h2 class="font-heading text-xl sm:text-2xl font-bold text-brandNavy mb-4">Complete Meat &amp; Seafood Reference Cluster (10 Free Sheets)</h2>
